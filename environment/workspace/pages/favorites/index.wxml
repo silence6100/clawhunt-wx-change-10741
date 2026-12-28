@@ -1,0 +1,14 @@
+<view class="page">
+  <view class="header">我的收藏（{{total}}）</view>
+  <view wx:if="{{loading}}">加载中...</view>
+  <view wx:elif="{{error}}" bindtap="onRetry">{{error}}（点击重试）</view>
+  <view class="empty" wx:elif="{{!items.length}}">还没有收藏任何商品</view>
+  <view wx:else>
+    <view class="fav-item" wx:for="{{items}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+      <view class="title">{{item.title}}</view>
+      <view class="price">¥{{item.priceYuan}}</view>
+      <view class="remove" data-id="{{item.id}}" catchtap="onRemoveFavorite">取消收藏</view>
+    </view>
+    <view wx:if="{{finished}}">没有更多了</view>
+  </view>
+</view>

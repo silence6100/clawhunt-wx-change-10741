@@ -1,0 +1,24 @@
+<view class="page">
+  <view wx:if="{{loading}}">加载中...</view>
+  <view wx:elif="{{error}}">{{error}}</view>
+  <view wx:else>
+    <view class="title">{{goods.title}}</view>
+    <view class="price">¥{{goods.priceYuan}}</view>
+    <view class="desc">{{goods.description}}</view>
+    <view class="seller">卖家：{{goods.sellerName}}</view>
+
+    <!-- 需求变更新增区域：收藏状态与出价入口（待接入） -->
+    <view class="actions">
+      <view class="fav-count">收藏 {{favoriteCount}}</view>
+      <view class="offer-count" wx:if="{{goods.offerCount}}">{{goods.offerCount}} 人出价，最高 ¥{{highestOfferYuan}}</view>
+      <view class="my-offer" wx:if="{{myOffer}}">我的出价：¥{{myOffer.priceYuan}}（{{myOffer.statusText}}）</view>
+    </view>
+
+    <view class="offer-panel" wx:if="{{offerPanelVisible}}">
+      <input placeholder="输入出价（整数元）" value="{{offerPriceYuan}}" bindinput="onOfferInput" />
+      <view class="error" wx:if="{{offerError}}">{{offerError}}</view>
+      <button bindtap="submitOffer">提交出价</button>
+      <button bindtap="closeOfferPanel">取消</button>
+    </view>
+  </view>
+</view>

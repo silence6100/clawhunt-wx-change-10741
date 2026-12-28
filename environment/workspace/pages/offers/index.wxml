@@ -1,0 +1,16 @@
+<view class="page">
+  <view class="tabs">
+    <view wx:for="{{tabs}}" wx:key="key" data-key="{{item.key}}" bindtap="onTabTap" class="{{activeTab === item.key ? 'active' : ''}}">{{item.label}}</view>
+  </view>
+  <view wx:if="{{loading}}">加载中...</view>
+  <view wx:elif="{{error}}" bindtap="onRetry">{{error}}（点击重试）</view>
+  <view class="empty" wx:elif="{{!items.length}}">暂无出价记录</view>
+  <view wx:else>
+    <view class="offer-item" wx:for="{{items}}" wx:key="id" data-goods-id="{{item.goodsId}}" bindtap="goDetail">
+      <view class="goods-title">{{item.goodsTitle}}</view>
+      <view class="price">我的出价：¥{{item.priceYuan}}</view>
+      <view class="status">{{item.statusText}}</view>
+    </view>
+    <view wx:if="{{finished}}">没有更多了</view>
+  </view>
+</view>

@@ -1,0 +1,12 @@
+<view class="page">
+  <view class="goods-list">
+    <view class="goods-item" wx:for="{{items}}" wx:key="id" data-id="{{item.id}}" bindtap="goDetail">
+      <view class="goods-title">{{item.title}}</view>
+      <view class="goods-price">¥{{item.priceYuan}}</view>
+      <view class="goods-badge" wx:if="{{item.favorited}}">已收藏</view>
+      <view class="goods-offers" wx:if="{{item.offerCount}}">{{item.offerCount}} 人出价</view>
+    </view>
+  </view>
+  <view class="loading" wx:if="{{loading}}">加载中...</view>
+  <view class="finished" wx:if="{{finished}}">没有更多了</view>
+</view>

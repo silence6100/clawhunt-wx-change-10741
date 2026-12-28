@@ -1,0 +1,255 @@
+[
+ {
+  "name": "E0 空提交（未实现骨架）",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 22.6,
+  "counts": {
+   "tests": 40,
+   "pass": 6,
+   "fail": 34
+  }
+ },
+ {
+  "name": "ORACLE 参考解",
+  "reward": 1,
+  "expect": "1",
+  "seconds": 2.2,
+  "counts": {
+   "tests": 40,
+   "pass": 40,
+   "fail": 0
+  }
+ },
+ {
+  "name": "M1 收藏只改本地不调接口",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.0,
+  "counts": {
+   "tests": 40,
+   "pass": 34,
+   "fail": 6
+  }
+ },
+ {
+  "name": "M2 收藏不防重复提交",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.1,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M3 未登录不拦截收藏",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.1,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M4 列表 onShow 不同步收藏",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.5,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M5 列表同步不更新 items",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.1,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M6 收藏页取消收藏不调接口",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 4.2,
+  "counts": {
+   "tests": 40,
+   "pass": 38,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M7 收藏页取消收藏不从列表移除",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 7.2,
+  "counts": {
+   "tests": 40,
+   "pass": 38,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M8 收藏页空态不置 finished",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 4.2,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M9 收藏页 onRetry 空实现",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 4.2,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M10 收藏页价格未格式化",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.5,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M11 收藏页未登录不拦截",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.1,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M12 不拦截对自己的商品出价",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.2,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M13 不校验正整数元",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.1,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M14 不校验高于当前价",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.2,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M15 出价失败不复位 submittingOffer",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.1,
+  "counts": {
+   "tests": 40,
+   "pass": 38,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M16 出价成功不写 myOffer",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 8.1,
+  "counts": {
+   "tests": 40,
+   "pass": 38,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M17 未登录不拦截出价",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.0,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "M18 状态文案映射错误",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 2.1,
+  "counts": {
+   "tests": 40,
+   "pass": 38,
+   "fail": 2
+  }
+ },
+ {
+  "name": "M19 我的出价 onShow 不重新加载",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 25.7,
+  "counts": {
+   "tests": 40,
+   "pass": 31,
+   "fail": 9
+  }
+ },
+ {
+  "name": "M20 tab 切换不按分类请求",
+  "reward": 0,
+  "expect": "0",
+  "seconds": 4.8,
+  "counts": {
+   "tests": 40,
+   "pass": 39,
+   "fail": 1
+  }
+ },
+ {
+  "name": "ALT 第二实现（独立写法）",
+  "reward": 1,
+  "expect": "1",
+  "seconds": 2.1,
+  "counts": {
+   "tests": 40,
+   "pass": 40,
+   "fail": 0
+  }
+ }
+]
